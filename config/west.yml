@@ -8,9 +8,6 @@ manifest:
       url-base: https://github.com/caksoylar
     - name: takamaru-fpv  # <-- Battery level smoothing
       url-base: https://github.com/takamaru-fpv
-      
-    - name: mjmjm0101  # <-- 慣性スクロール
-      url-base: https://github.com/mjmjm0101
 
   projects:
     # ZMK: DYA Studio 用カスタム RPC サブシステム付き cormoran fork
@@ -80,10 +77,6 @@ manifest:
     - name: zmk-feature-non-lipo-battery-management
       remote: takamaru-fpv
       revision: voltage_division
-
-    - name: zmk-input-processor-scroll-inertia
-      remote: mjmjm0101
-      revision: main
       
   self:
     path: config
